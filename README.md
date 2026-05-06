@@ -11,7 +11,7 @@ I came to the United States for graduate school, and stayed.  I have the first P
 I have three public repositories on GitHub:
 * https://github.com/lagbolt/library which contains my writing, including presentations
 * https://github.com/lagbolt/catalog-errors which contains a collection of Python programs for scraping library catalogs and analyzing catalog data
-* https://github.com/lagbolt/mbox which contains a couple of small programs for processing mbox-format email archives
+* https://github.com/lagbolt/NLM-validator which represents an exercise in making some MARC/XML-specific code more format-agnostic
 
 #### Where else am I on the internet?
 
