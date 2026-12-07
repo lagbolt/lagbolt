@@ -8,7 +8,8 @@ I came to the United States for graduate school, and stayed.  I have the first P
 
 #### What is here on GitHub?
 
-I have three public repositories on GitHub:
+I have four public repositories on GitHub:
+* https://github.com/lagbolt/CARL.Connect which contains Python scripts and libraries for extracting and interpreting data from a CARL•Connect library system
 * https://github.com/lagbolt/library which contains my writing, including presentations
 * https://github.com/lagbolt/catalog-errors which contains a collection of Python programs for scraping library catalogs and analyzing catalog data
 * https://github.com/lagbolt/NLM-validator which represents an exercise in making some MARC/XML-specific code more format-agnostic
